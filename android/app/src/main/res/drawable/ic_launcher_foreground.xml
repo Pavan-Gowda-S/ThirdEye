@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Subtle upper awareness arc -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#38BDF8"
+        android:strokeAlpha="0.45"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round"
+        android:pathData="M34,34 Q54,22 74,34" />
+
+    <!-- Outer almond eye silhouette -->
+    <path
+        android:fillColor="#0B192C"
+        android:strokeColor="#38BDF8"
+        android:strokeWidth="3.2"
+        android:strokeLineJoin="round"
+        android:pathData="M22,54 Q54,28 86,54 Q54,80 22,54 Z" />
+
+    <!-- Outer iris glow ring -->
+    <path
+        android:fillColor="#0F766E"
+        android:fillAlpha="0.55"
+        android:strokeColor="#2DD4BF"
+        android:strokeWidth="2.6"
+        android:pathData="M54,54m-13.5,0a13.5,13.5 0,1 1,27 0a13.5,13.5 0,1 1,-27 0" />
+
+    <!-- Inner iris detail ring -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#5EEAD4"
+        android:strokeAlpha="0.65"
+        android:strokeWidth="1.2"
+        android:pathData="M54,54m-9.5,0a9.5,9.5 0,1 1,19 0a9.5,9.5 0,1 1,-19 0" />
+
+    <!-- Deep pupil -->
+    <path
+        android:fillColor="#05080F"
+        android:pathData="M54,54m-6.2,0a6.2,6.2 0,1 1,12.4 0a6.2,6.2 0,1 1,-12.4 0" />
+
+    <!-- Primary light reflection glint -->
+    <path
+        android:fillColor="#F8FAFC"
+        android:pathData="M58.2,49.5m-2.2,0a2.2,2.2 0,1 1,4.4 0a2.2,2.2 0,1 1,-4.4 0" />
+
+    <!-- Secondary subtle glint -->
+    <path
+        android:fillColor="#BAE6FD"
+        android:fillAlpha="0.8"
+        android:pathData="M50.5,57.5m-1.1,0a1.1,1.1 0,1 1,2.2 0a1.1,1.1 0,1 1,-2.2 0" />
+</vector>

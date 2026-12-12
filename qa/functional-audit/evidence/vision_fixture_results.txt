@@ -1,0 +1,19 @@
+2026-12-09 14:31:09.956895: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+AttributeError: 'MessageFactory' object has no attribute 'GetPrototype'
+AttributeError: 'MessageFactory' object has no attribute 'GetPrototype'
+AttributeError: 'MessageFactory' object has no attribute 'GetPrototype'
+2026-12-09 14:31:14.723911: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+AttributeError: 'MessageFactory' object has no attribute 'GetPrototype'
+AttributeError: 'MessageFactory' object has no attribute 'GetPrototype'
+C:\Users\Pavan Gowda S\.gemini\antigravity\brain\0251cb38-e3ea-4b0a-a879-14a1b5f016cb\scratch\yolo_venv\Lib\site-packages\tensorflow\lite\python\interpreter.py:457: UserWarning:     Warning: tf.lite.Interpreter is deprecated and is scheduled for deletion in
+    TF 2.20. Please use the LiteRT interpreter from the ai_edge_litert package.
+    See the [migration guide](https://ai.google.dev/edge/litert/migration)
+    for details.
+    
+  warnings.warn(_INTERPRETER_DELETION_WARNING)
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+secondsense/bottle.jpeg: yolo=64ms hits=[(39, 0.67), (39, 0.497), (39, 0.484)] | depth=2890ms min=0.55 max=5.43 span=4.89
+secondsense/bottle1.jpeg: yolo=59ms hits=[(60, 0.498), (60, 0.49), (60, 0.484)] | depth=2864ms min=0.01 max=8.94 span=8.93
+secondsense/stairs.jpg: yolo=48ms hits=[(74, 0.653), (74, 0.618), (74, 0.595)] | depth=2806ms min=0.25 max=8.41 span=8.16
+secondsense/stairs1.jpeg: yolo=52ms hits=[] | depth=2890ms min=0.50 max=5.65 span=5.15
+secondsense/stairs2.jpeg: yolo=45ms hits=[] | depth=2840ms min=0.11 max=8.01 span=7.90

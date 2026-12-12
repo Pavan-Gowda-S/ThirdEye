@@ -1,0 +1,29 @@
+{
+  "engine": "tflite:yolov11+depth",
+  "mode": "FLOW",
+  "inferMs": 816,
+  "frames": 3,
+  "thermalTier": "WARM",
+  "perfPolicy": "warm-idle",
+  "p90InferMs": 0,
+  "battTempC": 35,
+  "thermalHeadroom": 0.81283325,
+  "tier": "RED",
+  "cueDir": "C",
+  "cueProx": 0.5,
+  "dropOff": false,
+  "dropOffPct": 97,
+  "dropOffBaroConfirmed": false,
+  "hazardState": "SAFE",
+  "hazardConfidence": 0,
+  "hazardUrgency": 0,
+  "ducked": false,
+  "overhead": false,
+  "detections": [
+    {
+      "label": "person",
+      "score": "0.45",
+      "prox": "0.50"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" role="img" aria-labelledby="t d">
+  <title id="t">Third Eye Pro Max</title>
+  <desc id="d">An offline eyes-free assistant for blind and low-vision travellers, running on an Android phone.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1020"/>
+      <stop offset="0.55" stop-color="#1E1B4B"/>
+      <stop offset="1" stop-color="#0E7490"/>
+    </linearGradient>
+    <radialGradient id="iris" cx="0.4" cy="0.35" r="0.7">
+      <stop offset="0" stop-color="#67E8F9"/>
+      <stop offset="0.55" stop-color="#6366F1"/>
+      <stop offset="1" stop-color="#312E81"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#67E8F9" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#67E8F9" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="title" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#A5F3FC"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="340" rx="28" fill="url(#bg)"/>
+  <!-- soft rings -->
+  <circle cx="1010" cy="170" r="210" fill="none" stroke="#67E8F9" stroke-opacity="0.12" stroke-width="2"/>
+  <circle cx="1010" cy="170" r="150" fill="none" stroke="#67E8F9" stroke-opacity="0.18" stroke-width="2"/>
+  <circle cx="1010" cy="170" r="95" fill="url(#glow)"/>
+  <!-- the eye -->
+  <path d="M900 170 Q1010 70 1120 170 Q1010 270 900 170 Z" fill="#0B1020" fill-opacity="0.55" stroke="#A5F3FC" stroke-width="4"/>
+  <circle cx="1010" cy="170" r="52" fill="url(#iris)"/>
+  <circle cx="1010" cy="170" r="20" fill="#0B1020"/>
+  <circle cx="1024" cy="156" r="7" fill="#FFFFFF" fill-opacity="0.9"/>
+  <!-- sound waves -->
+  <g fill="none" stroke="#A5F3FC" stroke-linecap="round" stroke-width="5" stroke-opacity="0.8">
+    <path d="M840 150 q-18 20 0 40"/>
+    <path d="M815 136 q-30 34 0 68" stroke-opacity="0.5"/>
+  </g>
+  <!-- text -->
+  <text x="70" y="150" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="78" font-weight="800" fill="url(#title)">Third Eye Pro Max</text>
+  <text x="72" y="200" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="28" font-weight="500" fill="#CFFAFE">A second pair of eyes, in the phone already in your pocket.</text>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="700">
+    <rect x="72" y="236" rx="18" width="190" height="42" fill="#22D3EE" fill-opacity="0.18" stroke="#22D3EE" stroke-opacity="0.6"/>
+    <text x="167" y="264" text-anchor="middle" fill="#A5F3FC">100% on-device AI</text>
+    <rect x="278" y="236" rx="18" width="150" height="42" fill="#A78BFA" fill-opacity="0.18" stroke="#A78BFA" stroke-opacity="0.6"/>
+    <text x="353" y="264" text-anchor="middle" fill="#DDD6FE">Spatial audio</text>
+    <rect x="444" y="236" rx="18" width="150" height="42" fill="#34D399" fill-opacity="0.18" stroke="#34D399" stroke-opacity="0.6"/>
+    <text x="519" y="264" text-anchor="middle" fill="#A7F3D0">Android 11+</text>
+  </g>
+</svg>
